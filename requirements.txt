@@ -11,7 +11,7 @@ click==8.1.8
 click-didyoumean==0.3.0
 click-plugins==1.1.1
 click-repl==0.2.0
-Django==5.2
+Django==5.2.17
 gunicorn==23.0.0
 django-cors-headers==4.6.0
 django-environ==0.11.2
